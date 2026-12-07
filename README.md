@@ -148,14 +148,3 @@ v2 audit; confidence intervals are percentile bootstrap, 1,000 resamples.
 Code in this repository is released under the [MIT License](LICENSE). The
 AET-Bench dataset is released under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
-## Acknowledgments
-
-This research was supported by the Ningbo Science and Technology Project
-(Grant No. 2025Z058), the Postdoctoral Innovative Talent Support Program of the
-China Postdoctoral Science Foundation (Grant No. BX2026462), the China
-Postdoctoral Science Foundation General Program (Grant No. 2026M794682), the
-Priority-Funded Postdoctoral Research Project of Zhejiang Province (Grant No.
-ZJ2026116), the Research Program of State Key Laboratory of Complex and
-Critical Software Environment, and the Fundamental Research Funds for the
-Central Universities.
